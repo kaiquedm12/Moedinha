@@ -1,0 +1,15 @@
+appsettings.json
+
+
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=(localdb)\\mssqllocaldb;Database=MoedinhaDb;Trusted_Connection=True;MultipleActiveResultSets=true"
+  },
+  "Jwt": {
+    "Key": "teste",
+    "Issuer": "MoedinhaAPI",
+    "Audience": "MoedinhaClient",
+    "ExpireMinutes": 1440
+  },
+  "AllowedHosts": "*"
+}
